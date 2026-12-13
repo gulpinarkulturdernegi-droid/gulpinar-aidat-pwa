@@ -1,61 +1,28 @@
+
 <!doctype html>
 <html lang="tr">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#123d32">
-  <meta name="description" content="Gülpınar Derneği güvenli aidat sorgulama sistemi">
-  <title>Gülpınar Derneği | Aidat Sorgulama</title>
-  <link rel="icon" href="./gulpinar-logo.png">
-  <link rel="stylesheet" href="./styles.css?v=7">
-  <link rel="manifest" href="./manifest.webmanifest">
+  <meta name="robots" content="noindex">
+  <title>Gülpınar Derneği | Yeni Sisteme Yönlendiriliyorsunuz</title>
+
+  <meta http-equiv="refresh" content="0;url=https://gulpinar-dernek.web.app/?uye-giris=1">
+
+  <script>
+    window.location.replace(
+      "https://gulpinar-dernek.web.app/?uye-giris=1"
+    );
+  </script>
 </head>
 <body>
-  <div class="loading-screen" id="loadingScreen" aria-hidden="true">
-    <div class="loading-mark"><img src="./gulpinar-logo.png" alt=""></div>
-    <div class="loading-brand">GÜLPINAR DERNEĞİ</div>
-    <div class="loading-title">Aidat sistemine bağlanıyorsunuz</div>
-    <div class="loading-sub" id="loadingText">Güvenli bağlantı hazırlanıyor…</div>
-    <div class="loading-track"><span></span></div>
-    <div class="loading-foot">Birlikte daha güçlüyüz</div>
-  </div>
-
-  <main class="page">
-    <header class="topbar">
-      <div class="brand-mark"><img src="./gulpinar-logo.png" alt="Gülpınar Derneği logosu"></div>
-      <div class="brand-copy">
-        <div class="eyebrow">GÜLPINAR KÜLTÜR DAYANIŞMA VE YARDIMLAŞMA DERNEĞİ</div>
-        <div class="brand-name">Gülpınar Derneği</div>
-        <div class="brand-caption">Aidat Bilgi Sistemi</div>
-      </div>
-    </header>
-
-    <section class="query-card" aria-labelledby="pageTitle">
-      <div class="query-intro">
-        <span class="step">ÜYELİK BİLGİLERİ</span>
-        <h1 id="pageTitle">Aidat Sorgulama</h1>
-        <p>Aidat durumunuzu öğrenmek için T.C. kimlik numaranızı girin.</p>
-      </div>
-      <form id="queryForm" novalidate>
-        <label for="tc">T.C. Kimlik Numaranız</label>
-        <div class="field-wrap">
-          <input id="tc" name="tc" type="text" inputmode="numeric" autocomplete="off" maxlength="11" minlength="11" placeholder="11 haneli kimlik numaranız" aria-describedby="privacyNote" required>
-        </div>
-        <p class="privacy" id="privacyNote">Kimlik numaranız yalnızca üyelik kaydınızı bulmak için kullanılır. Tam kimlik numaranız sorgulama kayıtlarında saklanmaz.</p>
-        <button id="submitBtn" class="primary-btn" type="submit"><span>SORGULA</span><span aria-hidden="true">→</span></button>
-        <p id="message" class="message" role="status" aria-live="polite"></p>
-      </form>
-    </section>
-
-    <footer class="footer"><span>Gülpınar Derneği · Bilgi Sistemi</span><span>Birlik · Dayanışma · Kültür</span></footer>
-    <p class="bottom-note">Sorularınız için dernek yönetimiyle iletişime geçebilirsiniz.</p>
-    <section id="result" class="result" hidden aria-live="polite"></section>
-  </main>
-  <script src="./app.js?v=7"></script>
-  <script>
-    if ('serviceWorker' in navigator) {
-      window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
-    }
-  </script>
+  <p>Yeni dernek sistemine yönlendiriliyorsunuz...</p>
+  <p>
+    Yönlendirme gerçekleşmezse
+    <a href="https://gulpinar-dernek.web.app/?uye-giris=1">
+      buraya tıklayın.
+    </a>
+  </p>
 </body>
 </html>
